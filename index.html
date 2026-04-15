@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TO-DO APP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h2>🔥 TO DO LIST</h2>
+
+    <!-- INPUT -->
+    <div class="input-box">
+
+      <input type="text" id="taskInput" placeholder="Enter task">
+
+      <input type="date" id="dateInput">
+
+      <div class="time-row">
+        <input type="time" id="startTime">
+        <input type="time" id="endTime">
+      </div>
+
+      <select id="priorityInput">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <button onclick="addTask()">Add</button>
+
+    </div>
+
+    <!-- FILTERS -->
+    <div class="controls">
+      <button onclick="setFilter('all')">All</button>
+      <button onclick="setFilter('active')">Active</button>
+      <button onclick="setFilter('done')">Done</button>
+      <button onclick="clearDone()">Clear Done</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
